@@ -12,14 +12,7 @@ Most home alarms rely on sound, so a person who cannot hear the alarm may miss t
 
 ## How it works
 
-```mermaid
-flowchart LR
-    S[Gas, flame and motion sensors] --> E[ESP32]
-    E --> L[LED and buzzer]
-    E -->|Wi-Fi| F[Firebase Realtime Database]
-    F --> A[Flutter app]
-    A --> V[Vibration, animation and sound]
-```
+![Sensors send readings to the ESP32, then Firebase, then the Flutter app, which vibrates the phone](images/how-it-works.png)
 
 1. The ESP32 reads the three sensors and turns on a local LED and buzzer when it detects a hazard.
 2. It sends the sensor status to Firebase over Wi-Fi.
