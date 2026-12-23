@@ -2,7 +2,7 @@
 
 A smart home safety prototype for people who are deaf or hard of hearing. It detects fire, gas and motion, then alerts the person through a different phone vibration and full-screen animation for each hazard.
 
-![Model house with the SilentGuard sensors installed](images/prototype.jpg)
+<img src="images/prototype.jpg" width="560" alt="SilentGuard poster showing the model house with its sensors and wiring">
 
 Senior project by a team of three, Arab Open University, November 2025 to May 2026.
 
